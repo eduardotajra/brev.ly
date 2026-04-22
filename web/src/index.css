@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply min-h-screen;
+  }
+
+  body {
+    @apply bg-gray-200 text-gray-500 font-sans antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+}
